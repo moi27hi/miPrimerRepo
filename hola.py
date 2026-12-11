@@ -1,0 +1,1 @@
+print("Este es un codigo de ejemplo en Python.")
